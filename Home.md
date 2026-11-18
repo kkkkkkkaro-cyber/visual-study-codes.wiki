@@ -58,15 +58,14 @@ No code? Send just a topic or text and Claude suggests 2–3 fitting codes. Text
 All content in these examples is made up to show the layouts.
 示例图中的内容均为虚构，仅用于展示版式。
 
-| `/roadmap` | `/decision-matrix` |
-|---|---|
-| ![roadmap](https://raw.githubusercontent.com/kkkkkkkaro-cyber/visual-study-codes/main/examples/1794965912652_image.png) | ![decision-matrix](https://raw.githubusercontent.com/kkkkkkkaro-cyber/visual-study-codes/main/examples/1794965979252_image.png) |
-| **`/weekly-plan`** | **`/project-planner`** |
-| ![weekly-plan](https://raw.githubusercontent.com/kkkkkkkaro-cyber/visual-study-codes/main/examples/1794965983680_image.png) | ![project-planner](https://raw.githubusercontent.com/kkkkkkkaro-cyber/visual-study-codes/main/examples/1794965991369_image.png) |
-
-| **`/handwritten`** | **`/canvas`** |
-|---|---|
-| <img src="https://raw.githubusercontent.com/kkkkkkkaro-cyber/visual-study-codes/main/examples/1794965891438_image.png" alt="handwritten" width="304"> | <img src="https://raw.githubusercontent.com/kkkkkkkaro-cyber/visual-study-codes/main/examples/canvas_a4.png" alt="canvas" width="304"> |
+<table>
+<tr><td align="center"><b><code>/roadmap</code></b></td><td align="center"><b><code>/decision-matrix</code></b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/kkkkkkkaro-cyber/visual-study-codes/main/examples/1794965912652_image.png" alt="roadmap" height="420"></td><td align="center"><img src="https://raw.githubusercontent.com/kkkkkkkaro-cyber/visual-study-codes/main/examples/1794965979252_image.png" alt="decision-matrix" height="420"></td></tr>
+<tr><td align="center"><b><code>/weekly-plan</code></b></td><td align="center"><b><code>/project-planner</code></b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/kkkkkkkaro-cyber/visual-study-codes/main/examples/1794965983680_image.png" alt="weekly-plan" height="420"></td><td align="center"><img src="https://raw.githubusercontent.com/kkkkkkkaro-cyber/visual-study-codes/main/examples/1794965991369_image.png" alt="project-planner" height="420"></td></tr>
+<tr><td align="center"><b><code>/handwritten</code></b></td><td align="center"><b><code>/canvas</code></b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/kkkkkkkaro-cyber/visual-study-codes/main/examples/1794965891438_image.png" alt="handwritten" height="420"></td><td align="center"><img src="https://raw.githubusercontent.com/kkkkkkkaro-cyber/visual-study-codes/main/examples/canvas_a4.png" alt="canvas" height="420"></td></tr>
+</table>
 
 ## The 16 codes / 16 个代码
 
