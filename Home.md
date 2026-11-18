@@ -1,23 +1,57 @@
 # Visual Study Codes
 
-A Claude skill that turns any topic into a study visual or planner. Type a slash code followed by a topic, and Claude draws it for you.
+A skill for **Claude** and **OpenAI Codex** that turns any topic into a study visual or planner. Type a slash code followed by a topic, and it draws it for you.
 
-一个 Claude skill：输入斜杠代码 + 主题，Claude 就会把这个主题画成学习图或计划表。
+一个同时支持 **Claude** 和 **OpenAI Codex** 的 skill：输入斜杠代码 + 主题，就会把这个主题画成学习图或计划表。
+
+| | Claude | OpenAI Codex |
+|---|---|---|
+| Install / 安装 | See [README](https://github.com/kkkkkkkaro-cyber/visual-study-codes#install--安装) | Clone into the skills folder / 克隆到 skills 目录（见下方） |
+| Use / 调用 | `/roadmap 咖啡从豆到杯` | `$visual-study-codes /roadmap 咖啡从豆到杯` |
+
+## Install / 安装
+
+### Claude
+Follow the steps in the [README](https://github.com/kkkkkkkaro-cyber/visual-study-codes#install--安装).
+按 [README](https://github.com/kkkkkkkaro-cyber/visual-study-codes#install--安装) 里的步骤在 Claude 中安装。
+
+### OpenAI Codex
+Clone the repo into a Codex skills folder. `SKILL.md` is at the repo root, so nothing else needs setting up. Requires a Codex version with Skills support.
+把仓库克隆到 Codex 的 skills 目录即可，`SKILL.md` 就在仓库根目录，无需额外配置。需要支持 Skills 的 Codex 版本。
+
+**All projects (recommended) / 所有项目通用（推荐）**
+```bash
+mkdir -p ~/.agents/skills
+git clone https://github.com/kkkkkkkaro-cyber/visual-study-codes ~/.agents/skills/visual-study-codes
+```
+
+**Current project only / 仅当前项目**
+```bash
+mkdir -p .agents/skills
+git clone https://github.com/kkkkkkkaro-cyber/visual-study-codes .agents/skills/visual-study-codes
+```
+
+More: [Codex Skills documentation](https://developers.openai.com/codex/skills/)
 
 ## How to use / 用法
-1. Install the skill in Claude (see the [README](https://github.com/kkkkkkkaro-cyber/visual-study-codes#install--安装)).
-   在 Claude 里安装这个 skill（步骤见 [README](https://github.com/kkkkkkkaro-cyber/visual-study-codes#install--安装)）。
-2. Type a slash code followed by your input. The input can be:
-   输入斜杠代码 + 内容，内容可以是：
-   - **Just a topic / 只给主题**: e.g. `/roadmap coffee from bean to cup`. Claude works out 4–8 key steps itself and checks numbers and dates before drawing.
-     例如 `/roadmap 咖啡从豆到杯`。Claude 会自己整理 4–8 个关键步骤再画，遇到数字、日期这类信息会先查证。
-   - **A block of text / 一段文字**: e.g. `/sketchnotes` followed by your lecture notes or an article. Claude pulls out the key points and draws them.
-     例如 `/sketchnotes` 后面贴上你的课堂笔记或一段文章。它会从里面提炼要点，画成对应的图。
-   - **Your own schedule / 计划类**: e.g. `/weekly-plan report due Wed, dinner with friends Fri, run 30 min daily`. Only what you give is filled in; empty slots stay blank and no tasks are invented.
-     例如 `/weekly-plan 周三交报告，周五和朋友吃饭，每天跑步30分钟`。它只用你给的安排来填表，没写到的格子会留空，不会替你编任务。
+Type a slash code followed by your input. The input can be:<br>
+输入斜杠代码 + 内容，内容可以是：
+- **Just a topic / 只给主题**: e.g. `/roadmap coffee from bean to cup`. Claude works out 4–8 key steps itself and checks numbers and dates before drawing.
+  例如 `/roadmap 咖啡从豆到杯`。Claude 会自己整理 4–8 个关键步骤再画，遇到数字、日期这类信息会先查证。
+- **A block of text / 一段文字**: e.g. `/sketchnotes` followed by your lecture notes or an article. Claude pulls out the key points and draws them.
+  例如 `/sketchnotes` 后面贴上你的课堂笔记或一段文章。它会从里面提炼要点，画成对应的图。
+- **Your own schedule / 计划类**: e.g. `/weekly-plan report due Wed, dinner with friends Fri, run 30 min daily`. Only what you give is filled in; empty slots stay blank and no tasks are invented.
+  例如 `/weekly-plan 周三交报告，周五和朋友吃饭，每天跑步30分钟`。它只用你给的安排来填表，没写到的格子会留空，不会替你编任务。
 
 No code? Send just a topic or text and Claude suggests 2–3 fitting codes. Text in the visual follows the language you write in.
 不写代码也行：只发主题或文字，Claude 会推荐 2–3 个合适的代码让你选。图里的文字跟随你输入的语言。
+
+> **In Codex / 在 Codex 中**：put `$visual-study-codes` in front of the code. 在代码前加上 `$visual-study-codes`：
+> ```
+> $visual-study-codes /flowchart how photosynthesis works
+> $visual-study-codes /timeline World War II
+> $visual-study-codes /weekly-plan exam revision for finals
+> ```
 
 ## Examples / 示例
 
@@ -57,84 +91,3 @@ All content in these examples is made up to show the layouts.
 |---|---|---|
 | `/weekly-plan` | Weekly study or task schedule | 一周学习或任务安排 |
 | `/project-planner` | Project broken into tasks and milestones | 拆成任务和里程碑的项目计划 |
-
-<h2><span>Using with OpenAI Codex</span></h2><p><span>Visual Study Codes also supports </span><strong><span>OpenAI Codex</span></strong><span>. You can use the same 16 visual study commands in Codex without changing the original Claude setup.</span></p><h3><span>Installation</span></h3><p><strong><span>Option 1: User-level installation (recommended)</span></strong></p><p><span>Install the skill for all your Codex projects:</span></p><pre><code><span>mkdir -p ~/.agents/skills
-git clone https://github.com/kkkkkkkaro-cyber/visual-study-codes ~/.agents/skills/visual-study-codes</span></code></pre><p><strong><span>Option 2: Project-level installation</span></strong></p><p><span>Install the skill only for your current project:</span></p><pre><code><span>mkdir -p .agents/skills
-git clone https://github.com/kkkkkkkaro-cyber/visual-study-codes .agents/skills/visual-study-codes</span></code></pre><h3><span>How to use</span></h3><p><span>Once installed, Codex can discover the skill from its skills directory.</span></p><p><span>Invoke it by typing:</span></p><pre><code><span>$visual-study-codes</span></code></pre><p><span>You can then describe what you want to visualize.</span></p><p><span>For example:</span></p><pre><code><span>$visual-study-codes /flowchart how photosynthesis works</span></code></pre><pre><code><span>$visual-study-codes /timeline World War II</span></code></pre><pre><code><span>$visual-study-codes /weekly-plan exam revision for finals</span></code></pre><h3><span>Available visual codes</span></h3><p><span>Codex supports the same 16 visual codes:</span></p>
-Category | Codes
--- | --
-Planning | /blueprint, /roadmap, /weekly-plan, /project-planner
-Analysis | /decision-matrix, /layers, /tree, /timeline
-Structure | /flowchart, /diagram, /cycle, /exploded-view
-Visual learning | /handwritten, /infographic, /canvas, /sketchnotes
-
-<h3><span>Requirements</span></h3><ul><li><p><span>OpenAI Codex with Skills support.</span></p></li><li><p><span>The skill repository installed in a recognized skills directory.</span></p></li><li><p><span>The skill's </span><code><span>SKILL.md</span></code><span> file available at the repository root.</span></p></li></ul><p><span>For more information, see the </span><a href="https://developers.openai.com/codex/skills/"><span>official Codex Skills documentation</span></a><span>.</span></p><p><strong><span>Repository:</span></strong><span> </span><a href="https://github.com/kkkkkkkaro-cyber/visual-study-codes"><span>https://github.com/kkkkkkkaro-cyber/visual-study-codes</span></a></p>## Using with OpenAI Codex
-
-Visual Study Codes also supports **OpenAI Codex**. You can use the same 16 visual study commands in Codex without changing the original Claude setup.
-
-### Installation
-
-**Option 1: User-level installation (recommended)**
-
-Install the skill for all your Codex projects:
-
-```bash
-mkdir -p ~/.agents/skills
-git clone https://github.com/kkkkkkkaro-cyber/visual-study-codes ~/.agents/skills/visual-study-codes
-```
-
-**Option 2: Project-level installation**
-
-Install the skill only for your current project:
-
-```bash
-mkdir -p .agents/skills
-git clone https://github.com/kkkkkkkaro-cyber/visual-study-codes .agents/skills/visual-study-codes
-```
-
-### How to use
-
-Once installed, Codex can discover the skill from its skills directory.
-
-Invoke it by typing:
-
-```text
-$visual-study-codes
-```
-
-You can then describe what you want to visualize.
-
-For example:
-
-```text
-$visual-study-codes /flowchart how photosynthesis works
-```
-
-```text
-$visual-study-codes /timeline World War II
-```
-
-```text
-$visual-study-codes /weekly-plan exam revision for finals
-```
-
-### Available visual codes
-
-Codex supports the same 16 visual codes:
-
-| Category | Codes |
-|---|---|
-| Planning | `/blueprint`, `/roadmap`, `/weekly-plan`, `/project-planner` |
-| Analysis | `/decision-matrix`, `/layers`, `/tree`, `/timeline` |
-| Structure | `/flowchart`, `/diagram`, `/cycle`, `/exploded-view` |
-| Visual learning | `/handwritten`, `/infographic`, `/canvas`, `/sketchnotes` |
-
-### Requirements
-
-- OpenAI Codex with Skills support.
-- The skill repository installed in a recognized skills directory.
-- The skill's `SKILL.md` file available at the repository root.
-
-For more information, see the [[official Codex Skills documentation](https://developers.openai.com/codex/skills/)](https://developers.openai.com/codex/skills/).
-
-**Repository:** https://github.com/kkkkkkkaro-cyber/visual-study-codes
