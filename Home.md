@@ -66,6 +66,8 @@ All content in these examples is made up to show the layouts.
 
 <p align="center"><b><code>/handwritten</code></b><br><img src="https://raw.githubusercontent.com/kkkkkkkaro-cyber/visual-study-codes/main/examples/1794965891438_image.png" width="420" alt="handwritten"></p>
 
+<p align="center"><b><code>/canvas</code></b><br><img src="https://raw.githubusercontent.com/kkkkkkkaro-cyber/visual-study-codes/main/examples/canvas_example.png" width="760" alt="canvas"></p>
+
 ## The 16 codes / 16 个代码
 
 ### Study visuals / 学习图
