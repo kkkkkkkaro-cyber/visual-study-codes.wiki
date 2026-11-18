@@ -64,9 +64,9 @@ All content in these examples is made up to show the layouts.
 | **`/weekly-plan`** | **`/project-planner`** |
 | ![weekly-plan](https://raw.githubusercontent.com/kkkkkkkaro-cyber/visual-study-codes/main/examples/1794965983680_image.png) | ![project-planner](https://raw.githubusercontent.com/kkkkkkkaro-cyber/visual-study-codes/main/examples/1794965991369_image.png) |
 
-<p align="center"><b><code>/handwritten</code></b><br><img src="https://raw.githubusercontent.com/kkkkkkkaro-cyber/visual-study-codes/main/examples/1794965891438_image.png" width="420" alt="handwritten"></p>
-
-<p align="center"><b><code>/canvas</code></b><br><img src="https://raw.githubusercontent.com/kkkkkkkaro-cyber/visual-study-codes/main/examples/canvas_example.png" width="760" alt="canvas"></p>
+| **`/handwritten`** | **`/canvas`** |
+|---|---|
+| ![handwritten](https://raw.githubusercontent.com/kkkkkkkaro-cyber/visual-study-codes/main/examples/1794965891438_image.png) | ![canvas](https://raw.githubusercontent.com/kkkkkkkaro-cyber/visual-study-codes/main/examples/canvas_a4.png) |
 
 ## The 16 codes / 16 个代码
 
