@@ -66,7 +66,7 @@ All content in these examples is made up to show the layouts.
 
 | **`/handwritten`** | **`/canvas`** |
 |---|---|
-| <img src="https://raw.githubusercontent.com/kkkkkkkaro-cyber/visual-study-codes/main/examples/1794965891438_image.png" alt="handwritten" height="420"> | <img src="https://raw.githubusercontent.com/kkkkkkkaro-cyber/visual-study-codes/main/examples/canvas_a4.png" alt="canvas" height="420"> |
+| ![handwritten](https://raw.githubusercontent.com/kkkkkkkaro-cyber/visual-study-codes/main/examples/1794965891438_image.png) | ![canvas](https://raw.githubusercontent.com/kkkkkkkaro-cyber/visual-study-codes/main/examples/canvas_a4.png) |
 
 ## The 16 codes / 16 个代码
 
